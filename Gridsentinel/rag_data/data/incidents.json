@@ -1,0 +1,94 @@
+
+[
+    {
+      "id": "INC001",
+      "equipment": "Distribution Feeder F1",
+      "fault_type": "Overcurrent",
+      "symptoms": "Feeder relay operated, high current detected, downstream customers lost supply",
+      "cause": "Simulated phase-to-phase short circuit",
+      "action": "Isolate the affected feeder section and inspect the fault location",
+      "outcome": "Faulty section isolated and remaining healthy sections restored"
+    },
+    {
+      "id": "INC002",
+      "equipment": "Distribution Feeder F2",
+      "fault_type": "Earth Fault",
+      "symptoms": "Earth fault relay activated, residual current detected, feeder tripped",
+      "cause": "Simulated damaged cable insulation",
+      "action": "Locate the cable fault, isolate the damaged section, and test insulation",
+      "outcome": "Damaged cable section isolated before supply restoration"
+    },
+    {
+      "id": "INC003",
+      "equipment": "Distribution Transformer T1",
+      "fault_type": "Transformer Overload",
+      "symptoms": "Transformer loading exceeded its normal operating limit and temperature increased",
+      "cause": "Simulated excessive downstream demand",
+      "action": "Review loading, transfer suitable load to an alternative transformer if capacity permits",
+      "outcome": "Loading reduced to an acceptable operating level"
+    },
+    {
+      "id": "INC004",
+      "equipment": "Circuit Breaker CB3",
+      "fault_type": "Breaker Failure",
+      "symptoms": "Trip command issued but breaker status remained closed",
+      "cause": "Simulated breaker mechanism failure",
+      "action": "Escalate breaker failure, isolate through an approved upstream protection scheme",
+      "outcome": "Affected equipment isolated and breaker inspection requested"
+    },
+    {
+      "id": "INC005",
+      "equipment": "Distribution Feeder F3",
+      "fault_type": "Short Circuit",
+      "symptoms": "Instantaneous overcurrent protection operated and feeder current dropped after tripping",
+      "cause": "Simulated short circuit on an overhead line",
+      "action": "Inspect the line, isolate the faulted section, and verify protection status",
+      "outcome": "Faulted section isolated and unaffected sections restored"
+    },
+    {
+      "id": "INC006",
+      "equipment": "Distribution Feeder F4",
+      "fault_type": "Repeated Tripping",
+      "symptoms": "Feeder tripped repeatedly after attempted restoration",
+      "cause": "Simulated persistent fault on a downstream branch",
+      "action": "Avoid repeated re-energization, investigate the downstream branch and isolate the fault",
+      "outcome": "Persistent fault identified and isolated"
+    },
+    {
+      "id": "INC007",
+      "equipment": "Distribution Transformer T2",
+      "fault_type": "Overtemperature",
+      "symptoms": "Transformer temperature alarm appeared with elevated loading",
+      "cause": "Simulated cooling system problem",
+      "action": "Check cooling equipment, loading, and temperature limits",
+      "outcome": "Cooling issue referred for maintenance and loading monitored"
+    },
+    {
+      "id": "INC008",
+      "equipment": "Distribution Feeder F5",
+      "fault_type": "Voltage Drop",
+      "symptoms": "Low voltage reported at downstream distribution points",
+      "cause": "Simulated feeder overload and long feeder impedance",
+      "action": "Check feeder loading, voltage profile, and available load transfer options",
+      "outcome": "Load balancing improved the downstream voltage profile"
+    },
+    {
+      "id": "INC009",
+      "equipment": "Distribution Feeder F6",
+      "fault_type": "Earth Fault",
+      "symptoms": "Residual current increased and earth fault protection operated",
+      "cause": "Simulated moisture-related insulation deterioration",
+      "action": "Isolate the affected section and conduct cable insulation tests",
+      "outcome": "Affected section isolated for repair"
+    },
+    {
+      "id": "INC010",
+      "equipment": "Distribution Feeder F7",
+      "fault_type": "Overload",
+      "symptoms": "Feeder current exceeded its configured operating threshold",
+      "cause": "Simulated peak demand and uneven load distribution",
+      "action": "Review feeder capacity and transfer load only after checking alternate feeder limits",
+      "outcome": "Loading reduced after an approved load transfer"
+    }
+  ]
+  
